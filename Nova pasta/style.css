@@ -1,0 +1,483 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background-color: #0d0d16;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* cabeçalho */
+
+.topo {
+    background-color: #12121f;
+    border-bottom: 1px solid #292943;
+    padding: 22px 0;
+}
+
+.topo-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #7771ff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ccccdc;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #827dff;
+}
+
+
+/* banner principal */
+
+.banner {
+    padding: 85px 0;
+    background: linear-gradient(120deg, #15152a, #25204a);
+}
+
+.banner-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.banner-texto {
+    max-width: 600px;
+}
+
+.subtitulo {
+    color: #8983ff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.banner h1 {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.banner h1 span {
+    color: #8983ff;
+}
+
+.banner-texto > p:not(.subtitulo) {
+    color: #c4c4d4;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.botao-principal {
+    display: inline-block;
+    background-color: #716bfa;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-principal:hover {
+    background-color: #554ef0;
+}
+
+
+/* destaques */
+
+.banner-destaque {
+    width: 360px;
+    height: 260px;
+    background: linear-gradient(135deg, #716bfa, #302b65);
+    border: 2px solid #8983ff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.destaque-conteudo {
+    text-align: center;
+}
+
+.destaque-conteudo p {
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.destaque-conteudo h2 {
+    font-size: 42px;
+    font-family: "Trebuchet MS", sans-serif;
+    margin: 15px 0;
+}
+
+.destaque-conteudo span {
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+
+
+.faixa {
+    background: linear-gradient(to bottom, #25204a, #0d0d16);
+    padding: 18px 0;
+}
+
+
+
+/* TÍTULO DA COLEÇÃO */
+
+.colecao {
+    padding-top: 85px;
+    padding-bottom: 90px;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titulo-secao h2 {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.titulo-secao > p:last-child {
+    color: #aaaabe;
+}
+
+
+/* produtos */
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.card {
+    position: relative;
+    background-color: #191927;
+    border: 1px solid #35354c;
+    border-radius: 12px;
+    padding: 13px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #716bfa;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.etiqueta {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    background-color: #716bfa;
+    color: white;
+    padding: 6px 9px;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    z-index: 1;
+}
+
+.imagem-produto {
+    background-color: #eeeeee;
+    border-radius: 8px;
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.imagem-produto img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.card-body {
+    padding: 18px 5px 5px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    color: #aaaabe;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.card-rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.preco {
+    font-size: 20px;
+    font-weight: bold;
+    color: #8983ff;
+}
+
+.botao-comprar {
+    background-color: #716bfa;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-comprar:hover {
+    background-color: #554ef0;
+}
+
+
+/* sobre a loja */
+
+.sobre {
+    background-color: #151523;
+    padding: 80px 0;
+    border-top: 1px solid #292943;
+    border-bottom: 1px solid #292943;
+}
+
+.sobre-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.sobre-conteudo > div:first-child {
+    max-width: 550px;
+}
+
+.sobre h2 {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.sobre-conteudo p:not(.subtitulo) {
+    color: #aaaabe;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.sobre-frase {
+    background-color: #25234a;
+    border: 2px solid #716bfa;
+    border-radius: 15px;
+    padding: 40px;
+    text-align: center;
+    min-width: 300px;
+}
+
+.sobre-frase span {
+    color: #aaaabe;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.sobre-frase h3 {
+    color: #8983ff;
+    font-size: 27px;
+    margin-top: 15px;
+}
+
+
+/* AVISO */
+
+.aviso {
+    text-align: center;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.aviso h2 {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.aviso p {
+    color: #aaaabe;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #12121f;
+    border-top: 1px solid #292943;
+    padding: 35px 0;
+}
+
+.rodape-conteudo {
+    text-align: center;
+}
+
+.rodape .logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.rodape p {
+    color: #aaaabe;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.rodape .copyright {
+    color: #6d6d83;
+    margin-top: 20px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .banner h1 {
+        font-size: 38px;
+    }
+
+    .banner-destaque {
+        width: 280px;
+        height: 220px;
+    }
+
+    .sobre-frase {
+        min-width: 250px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .topo-conteudo {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .banner {
+        padding: 60px 0;
+    }
+
+    .banner-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .banner h1 {
+        font-size: 34px;
+    }
+
+    .banner-destaque {
+        width: 100%;
+        max-width: 320px;
+        height: 200px;
+    }
+
+    .faixa-conteudo {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .faixa p {
+        font-size: 10px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 29px;
+    }
+
+    .produtos {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+        margin: auto;
+    }
+
+    .sobre-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-frase {
+        width: 100%;
+        min-width: 0;
+    }
+
+}
+
+
+
