@@ -1,5 +1,3 @@
-
-
 * {
     margin: 0;
     padding: 0;
@@ -225,7 +223,6 @@ nav a:hover {
     font-size: 10px;
     font-weight: bold;
     border-radius: 4px;
-    z-index: 1;
 }
 
 .imagem-produto {
@@ -271,7 +268,20 @@ nav a:hover {
     padding-top: 20px;
 }
 
+
+.promoção {
+   margin-top: -10px;
+    align-self: flex-start;
+    text-decoration: line-through;
+    font-size: 16px;
+    font-weight: bold;
+    color: #4b479b;
+}
+
 .preco {
+
+   margin-top: 10px;
+    align-self: flex-start;
     font-size: 20px;
     font-weight: bold;
     color: #8983ff;
@@ -478,6 +488,3 @@ nav a:hover {
     }
 
 }
-
-
-
